@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  aegis-swarm:
+    build: .
+    container_name: aegis_swarm
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+    volumes:
+      - ./dcgs:/app/dcgs
+    restart: unless-stopped
+
+networks:
+  default:
+    name: aegis_network

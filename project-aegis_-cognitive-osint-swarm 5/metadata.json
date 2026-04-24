@@ -1,0 +1,12 @@
+{
+  "name": "Project AEGIS: Cognitive OSINT Swarm",
+  "description": "Advanced Electronic Gathering & Intelligence Swarm. Merges multi-agent cognitive architecture with DCGS OSINT capabilities including 3D topography, real-time behavioral adaptation, and neural threat analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI-powered OSINT gathering",
+    "Cognitive Swarm Orchestration",
+    "3D Force-Directed Graph Visualisation",
+    "Neural Anomaly Detection",
+    "Automated Strategic Intelligence Synthesis"
+  ]
+}
